@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Choose Reflection</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="reflection-page">
+
+  <main class="reflection-path">
+
+    <section class="reflection-intro">
+      <p class="small-text">Forest Path</p>
+
+      <h1 id="reflectionGreeting">How would you like to spend your time today?</h1>
+
+      <p>
+        There is no right or wrong choice.
+        Choose the space that feels right for you.
+      </p>
+    </section>
+
+    <section class="reflection-options">
+
+      <div class="reflection-card">
+        <div class="reflection-icon">📖</div>
+
+        <h2>A Quiet Reflection</h2>
+
+        <p>
+          Write privately.
+          No replies.
+          Just you and your thoughts.
+        </p>
+
+        <button class="zen-button" onclick="chooseReflection('quiet')">
+          Enter Quiet Reflection
+        </button>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-icon">☕</div>
+
+        <h2>A Shared Reflection</h2>
+
+        <p>
+          Write to your companion.
+          No robot replies.
+          Just a real person quietly beside you.
+        </p>
+
+        <button class="zen-button" onclick="chooseReflection('shared')">
+          Enter Shared Reflection
+        </button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

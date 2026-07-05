@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Emotion Garden</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="emotions-page">
+
+  <main class="emotion-garden">
+
+    <section class="garden-intro">
+      <p class="small-text">Emotion Garden</p>
+      <h1>Choose what feels closest.</h1>
+      <p>
+        You do not have to explain everything yet.
+        Just choose what feels nearest to your mood.
+      </p>
+    </section>
+
+    <section class="flower-field">
+
+      <button class="flower-card" onclick="chooseEmotion('peaceful')">
+        <span class="emotion-emoji">🍃</span>
+        <p>Peaceful</p>
+      </button>
+
+      <button class="flower-card" onclick="chooseEmotion('hopeful')">
+        <span class="emotion-emoji">🌸</span>
+        <p>Hopeful</p>
+      </button>
+
+      <button class="flower-card" onclick="chooseEmotion('hurt')">
+        <span class="emotion-emoji">🥀</span>
+        <p>Hurt</p>
+      </button>
+
+      <button class="flower-card" onclick="chooseEmotion('overwhelmed')">
+        <span class="emotion-emoji">🌧️</span>
+        <p>Overwhelmed</p>
+      </button>
+
+      <button class="flower-card" onclick="chooseEmotion('angry')">
+        <span class="emotion-emoji">🔥</span>
+        <p>Angry</p>
+      </button>
+
+      <button class="flower-card" onclick="chooseEmotion('lonely')">
+        <span class="emotion-emoji">🌙</span>
+        <p>Lonely</p>
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
